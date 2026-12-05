@@ -4,3 +4,4 @@ matplotlib
 scipy
 cvxpy
 jupyter
+seaborn
