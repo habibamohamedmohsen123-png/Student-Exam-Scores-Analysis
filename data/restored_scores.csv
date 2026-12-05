@@ -1,4 +1,4 @@
-student_id,first_name,last_name,grade_level,homeroom,math_score,reading_score,science_score,average_score,letter_grade,attendance_pct,restored_math_score,restored_reading_score,restored_science_score,restored_average_score,restored_letter_grade
+student_id,first_name,last_name,grade_level,homeroom,math_score,reading_score,science_score,average_score,letter_grade,attendance_pct,reopt_math_score,reopt_reading_score,reopt_science_score,reopt_average_score,reopt_letter_grade
 S20001,Elizabeth,Kim,9,9B,56,53,57,55.3,F,92.8,62.63,60.42,63.4,62.1,D
 S20002,Emily,Cook,9,9B,80,73,90,81.0,B,92.8,78.63,73.76,85.4,79.3,C
 S20003,Ashley,Moore,10,10A,72,66,58,65.3,D,92.5,73.29,69.09,64.07,68.8,D
